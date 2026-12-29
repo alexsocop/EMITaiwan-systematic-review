@@ -1,0 +1,6 @@
+# Only explicitly reviewed files are eligible for local Git staging.
+*
+!/.gitignore
+!/README.md
+!/01_Protocol/
+!/01_Protocol/protocol-v0.7.md
